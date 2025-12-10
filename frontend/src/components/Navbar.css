@@ -1,0 +1,36 @@
+.navbar {
+  background: #0056b3;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links li {
+  display: inline;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.logout-btn {
+  color: red;
+}
+
+.login-btn {
+  color: lightgreen;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}

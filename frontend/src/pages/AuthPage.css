@@ -1,0 +1,56 @@
+.auth-container {
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgb(195, 16, 16);
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  h2 {
+    margin-bottom: 20px;
+  }
+  
+  input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #2a20df;
+    border-radius: 5px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #0056b3;
+  }
+  
+  .error {
+    color: red;
+    font-size: 14px;
+  }
+  
+  p {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  
+  span {
+    color: #007bff;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  span:hover {
+    text-decoration: underline;
+  }
+  
